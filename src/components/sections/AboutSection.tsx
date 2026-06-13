@@ -4,10 +4,20 @@ import React from 'react';
 import Image from 'next/image';
 import { FaCode, FaMobile, FaServer, FaDatabase } from 'react-icons/fa';
 import AnimateOnScroll from '../ui/AnimateOnScroll';
-import { useParallax } from '../../hooks/useParallax';
 
 const AboutSection: React.FC = () => {
-  const imageParallaxRef = useParallax(0.12);
+  const [scrollProgress, setScrollProgress] = React.useState(0);
+
+  React.useEffect(() => {
+    const handleScroll = () => {
+      const heroHeight = window.innerHeight;
+      const progress = Math.min(1, Math.max(0, window.scrollY / heroHeight));
+      setScrollProgress(progress);
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
@@ -46,18 +56,10 @@ const AboutSection: React.FC = () => {
             </div>
           </AnimateOnScroll>
 
-          {/* Right Side - Image */}
+          {/* Right Side - Image Placeholder */}
           <AnimateOnScroll className="animate-fade-in-right">
-            <div ref={imageParallaxRef} className="relative transition-transform duration-100 lg:pt-0 pt-20">
-              <div className="relative w-64 sm:w-80 lg:w-[500px] mx-auto lg:mx-0 overflow-hidden rounded-lg shadow-2xl transition-all duration-500 group">
-                  <Image
-                      src="/images/about-image.jpeg"
-                      alt="About Davin Metoti"
-                      width={500}
-                      height={600}
-                      className="object-cover w-full h-full transition-transform duration-700 ease-in-out scale-150 group-hover:scale-[1.55]"
-                  />
-              </div>
+            <div className="relative lg:pt-0 pt-20">
+              <div className="relative w-64 sm:w-80 lg:w-[480px] h-[360px] sm:h-[420px] lg:h-[580px] mx-auto lg:mx-0 pointer-events-none" />
             </div>
           </AnimateOnScroll>
         </div>

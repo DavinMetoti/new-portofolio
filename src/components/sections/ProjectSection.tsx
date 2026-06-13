@@ -4,7 +4,6 @@ import React, { useState } from 'react';
 import { FaGithub, FaExternalLinkAlt, FaCalendarAlt, FaChevronLeft, FaChevronRight, FaEye, FaTimes } from 'react-icons/fa';
 import Image from 'next/image';
 import AnimateOnScroll from '../ui/AnimateOnScroll';
-import { useParallax } from '../../hooks/useParallax';
 
 interface Project {
   title: string;
@@ -18,7 +17,6 @@ interface Project {
 }
 
 const ProjectSection: React.FC = () => {
-  const parallaxRef = useParallax(0.08);
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
@@ -46,10 +44,10 @@ const ProjectSection: React.FC = () => {
     },
     {
       title: "KSP Cahaya Anugrah Sentosa",
-      description: "A modern, responsive portfolio website built with Next.js featuring smooth animations and optimized performance.",
+      description: "A modern, responsive portfolio website built with Codeigniter 3 featuring smooth animations and optimized performance.",
       longDescription: "Designed and developed a personal portfolio website showcasing projects and skills. Implemented modern web technologies with focus on performance, accessibility, and user experience. Features include smooth scroll animations, responsive design, dark mode, and SEO optimization.",
       image: "/images/projects/ksp-cas/ksp-cas.png",
-      previewImage: ["/images/projects/ksp-cas/ksp-cas.png","/images/projects/ksp-cas/ksp-cas-2.png", "/images/projects/ksp-cas/ksp-cas-3.png", "/images/projects/ksp-cas/ksp-cas-4.png", "/images/projects/ksp-cas/ksp-cas-5.png", "/images/projects/ksp-cas/ksp-cas-6.png"],
+      previewImage: ["/images/projects/ksp-cas/ksp-cas.png", "/images/projects/ksp-cas/ksp-cas-2.png", "/images/projects/ksp-cas/ksp-cas-3.png", "/images/projects/ksp-cas/ksp-cas-4.png", "/images/projects/ksp-cas/ksp-cas-5.png", "/images/projects/ksp-cas/ksp-cas-6.png"],
       technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
       date: "2023",
       featured: false
@@ -70,7 +68,7 @@ const ProjectSection: React.FC = () => {
       longDescription: "Developed a comprehensive real estate platform for property listings and searches. Integrated Google Maps for location-based searches, implemented advanced filtering options, and added virtual tour capabilities. Features include property comparison, saved searches, and agent contact forms.",
       image: "/images/projects/ccra/ccra.png",
       technologies: ["React", "Node.js", "MongoDB", "Google Maps API", "Cloudinary", "Stripe"],
-      previewImage: ["/images/projects/ccra/ccra.png","/images/projects/ccra/ccra-2.png", "/images/projects/ccra/ccra-3.png", "/images/projects/ccra/ccra-4.png", "/images/projects/ccra/ccra-5.png", "/images/projects/ccra/ccra-6.png"],
+      previewImage: ["/images/projects/ccra/ccra.png", "/images/projects/ccra/ccra-2.png", "/images/projects/ccra/ccra-3.png", "/images/projects/ccra/ccra-4.png", "/images/projects/ccra/ccra-5.png", "/images/projects/ccra/ccra-6.png"],
       date: "2022",
       featured: false
     },
@@ -79,7 +77,7 @@ const ProjectSection: React.FC = () => {
       description: "A comprehensive social media management dashboard with analytics, scheduling, and multi-platform integration.",
       longDescription: "Built a social media management platform that allows users to manage multiple social media accounts from a single dashboard. Features include post scheduling, analytics tracking, engagement monitoring, and automated reporting.",
       image: "/images/projects/perpus/perpus.png",
-      previewImage: ["/images/projects/perpus/perpus.png","/images/projects/perpus/perpus-2.png", "/images/projects/perpus/perpus-3.png", "/images/projects/perpus/perpus-4.png", "/images/projects/perpus/perpus-5.png", "/images/projects/perpus/perpus-6.png"],
+      previewImage: ["/images/projects/perpus/perpus.png", "/images/projects/perpus/perpus-2.png", "/images/projects/perpus/perpus-3.png", "/images/projects/perpus/perpus-4.png", "/images/projects/perpus/perpus-5.png", "/images/projects/perpus/perpus-6.png"],
       technologies: ["React", "Node.js", "MongoDB", "Chart.js", "Social APIs", "Socket.io"],
       date: "2022",
       featured: false
@@ -89,7 +87,7 @@ const ProjectSection: React.FC = () => {
       description: "An online learning platform with course management, video streaming, and progress tracking features.",
       longDescription: "Developed a complete LMS with course creation tools, video streaming capabilities, quiz systems, and student progress tracking. Includes admin panel for content management and analytics.",
       image: "/images/projects/osce/osce.png",
-      previewImage: ["/images/projects/osce/osce.png","/images/projects/osce/osce-2.png", "/images/projects/osce/osce-3.png", "/images/projects/osce/osce-4.png", "/images/projects/osce/osce-5.png", "/images/projects/osce/osce-6.png"],
+      previewImage: ["/images/projects/osce/osce.png", "/images/projects/osce/osce-2.png", "/images/projects/osce/osce-3.png", "/images/projects/osce/osce-4.png", "/images/projects/osce/osce-5.png", "/images/projects/osce/osce-6.png"],
       technologies: ["Next.js", "PostgreSQL", "AWS S3", "Video.js", "Stripe", "JWT"],
       date: "2022",
       featured: false
@@ -99,7 +97,7 @@ const ProjectSection: React.FC = () => {
       description: "A mobile-first fitness application with workout tracking, progress charts, and social features.",
       longDescription: "Created a fitness tracking app with workout logging, progress visualization, social challenges, and nutrition tracking. Features include custom workout plans and integration with wearable devices.",
       image: "/images/projects/hris-pot/hris-pot.png",
-      previewImage: ["/images/projects/hris-pot/hris-pot.png","/images/projects/hris-pot/hris-pot-2.png", "/images/projects/hris-pot/hris-pot-3.png", "/images/projects/hris-pot/hris-pot-4.png", "/images/projects/hris-pot/hris-pot-5.png", "/images/projects/hris-pot/hris-pot-6.png"],
+      previewImage: ["/images/projects/hris-pot/hris-pot.png", "/images/projects/hris-pot/hris-pot-2.png", "/images/projects/hris-pot/hris-pot-3.png", "/images/projects/hris-pot/hris-pot-4.png", "/images/projects/hris-pot/hris-pot-5.png", "/images/projects/hris-pot/hris-pot-6.png"],
       technologies: ["React Native", "Firebase", "Chart.js", "HealthKit", "Google Fit"],
       date: "2021",
       featured: false
@@ -109,7 +107,7 @@ const ProjectSection: React.FC = () => {
       description: "Real-time cryptocurrency price tracking with portfolio management and market analysis tools.",
       longDescription: "Built a crypto tracking application with real-time price updates, portfolio management, technical analysis charts, and news aggregation. Includes price alerts and market trend analysis.",
       image: "/images/projects/spm/spm.png",
-      previewImage: ["/images/projects/spm/spm.png","/images/projects/spm/spm-2.png", "/images/projects/spm/spm-3.png", "/images/projects/spm/spm-4.png", "/images/projects/spm/spm-5.png", "/images/projects/spm/spm-6.png"],
+      previewImage: ["/images/projects/spm/spm.png", "/images/projects/spm/spm-2.png", "/images/projects/spm/spm-3.png", "/images/projects/spm/spm-4.png", "/images/projects/spm/spm-5.png", "/images/projects/spm/spm-6.png"],
       technologies: ["Vue.js", "CoinGecko API", "Chart.js", "WebSocket", "PWA"],
       date: "2021",
       featured: false
@@ -119,7 +117,7 @@ const ProjectSection: React.FC = () => {
       description: "A complete event management platform with ticketing, registration, and attendee management.",
       longDescription: "Developed an event management system with online ticketing, event creation tools, attendee management, and payment processing. Includes features for virtual and hybrid events.",
       image: "/images/projects/lumos-academy/lumos-academy.png",
-      previewImage: ["/images/projects/lumos-academy/lumos-academy.png","/images/projects/lumos-academy/lumos-academy-2.png", "/images/projects/lumos-academy/lumos-academy-3.png", "/images/projects/lumos-academy/lumos-academy-4.png", "/images/projects/lumos-academy/lumos-academy-5.png", "/images/projects/lumos-academy/lumos-academy-6.png"],
+      previewImage: ["/images/projects/lumos-academy/lumos-academy.png", "/images/projects/lumos-academy/lumos-academy-2.png", "/images/projects/lumos-academy/lumos-academy-3.png", "/images/projects/lumos-academy/lumos-academy-4.png", "/images/projects/lumos-academy/lumos-academy-5.png", "/images/projects/lumos-academy/lumos-academy-6.png"],
       technologies: ["Angular", "Node.js", "MongoDB", "Stripe", "SendGrid", "Zoom API"],
       date: "2021",
       featured: false
@@ -129,7 +127,7 @@ const ProjectSection: React.FC = () => {
       description: "A complete event management platform with ticketing, registration, and attendee management.",
       longDescription: "Developed an event management system with online ticketing, event creation tools, attendee management, and payment processing. Includes features for virtual and hybrid events.",
       image: "/images/projects/schoora/schoora.png",
-      previewImage: ["/images/projects/schoora/schoora.png","/images/projects/schoora/schoora-2.png", "/images/projects/schoora/schoora-3.png", "/images/projects/schoora/schoora-4.png", "/images/projects/schoora/schoora-5.png", "/images/projects/schoora/schoora-6.png","/images/projects/schoora/schoora-7.png", "/images/projects/schoora/schoora-8.png", "/images/projects/schoora/schoora-9.png"],
+      previewImage: ["/images/projects/schoora/schoora.png", "/images/projects/schoora/schoora-2.png", "/images/projects/schoora/schoora-3.png", "/images/projects/schoora/schoora-4.png", "/images/projects/schoora/schoora-5.png", "/images/projects/schoora/schoora-6.png", "/images/projects/schoora/schoora-7.png", "/images/projects/schoora/schoora-8.png", "/images/projects/schoora/schoora-9.png"],
       technologies: ["Angular", "Node.js", "MongoDB", "Stripe", "SendGrid", "Zoom API"],
       date: "2021",
       featured: false
@@ -168,7 +166,6 @@ const ProjectSection: React.FC = () => {
   return (
     <section id="project" className="relative min-h-screen bg-[#3d4451] flex items-center overflow-hidden pt-20 pb-50 lg:pt-22 lg:pb-22">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 w-full">
-        <div ref={parallaxRef} className="transition-transform duration-100">
           {/* Section Title */}
           <AnimateOnScroll className="animate-fade-in">
             <div className="text-center mb-12 lg:mb-16">
@@ -232,13 +229,13 @@ const ProjectSection: React.FC = () => {
 
                     {/* Links */}
                     <div className="flex gap-3">
-                        <button
-                          onClick={() => openModal(project)}
-                          className="flex items-center px-4 py-2 bg-[#F5B841] text-[#242734] rounded-lg hover:bg-[#F5B841]/80 transition-all duration-300 text-sm font-medium"
-                        >
-                          <FaEye className="mr-2" />
-                          Preview Images
-                        </button>
+                      <button
+                        onClick={() => openModal(project)}
+                        className="flex items-center px-4 py-2 bg-[#F5B841] text-[#242734] rounded-lg hover:bg-[#F5B841]/80 transition-all duration-300 text-sm font-medium"
+                      >
+                        <FaEye className="mr-2" />
+                        Preview Images
+                      </button>
                     </div>
                   </div>
                 </div>
@@ -328,14 +325,14 @@ const ProjectSection: React.FC = () => {
 
                     {/* Links */}
                     <div className="flex gap-2 mt-auto">
-                        <button
-                          onClick={() => openModal(project)}
-                          className="flex-1 flex items-center justify-center px-3 py-1.5 bg-[#F5B841] text-[#242734] rounded hover:bg-[#F5B841]/80 transition-all duration-300 text-xs font-medium"
-                          title="Preview Images"
-                        >
-                          <FaEye className="mr-1" />
-                          Preview
-                        </button>
+                      <button
+                        onClick={() => openModal(project)}
+                        className="flex-1 flex items-center justify-center px-3 py-1.5 bg-[#F5B841] text-[#242734] rounded hover:bg-[#F5B841]/80 transition-all duration-300 text-xs font-medium"
+                        title="Preview Images"
+                      >
+                        <FaEye className="mr-1" />
+                        Preview
+                      </button>
                     </div>
                   </div>
                 </AnimateOnScroll>
@@ -351,7 +348,6 @@ const ProjectSection: React.FC = () => {
               </div>
             </AnimateOnScroll>
           </div>
-        </div>
       </div>
 
       {/* Modal for Image Preview */}

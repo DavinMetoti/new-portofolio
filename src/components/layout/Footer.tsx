@@ -112,9 +112,6 @@ const Footer: React.FC = () => {
             <p className="text-gray-400 text-sm">
               © {currentYear} Davin Metoti. All rights reserved.
             </p>
-            <p className="text-gray-400 text-sm">
-              Built with <span className="text-[#F5B841]">♥</span> using Next.js & Tailwind CSS
-            </p>
           </div>
         </div>
       </div>
